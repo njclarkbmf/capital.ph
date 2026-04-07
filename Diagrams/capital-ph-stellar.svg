@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+  <defs>
+    <style>
+      .title { font: 700 28px Arial, Helvetica, sans-serif; fill: #0f172a; }
+      .label { font: 600 22px Arial, Helvetica, sans-serif; fill: #1e293b; }
+      .text { font: 18px Arial, Helvetica, sans-serif; fill: #334155; }
+      .small { font: 17px Arial, Helvetica, sans-serif; fill: #334155; }
+      .box { fill: #ffffff; stroke: #334155; stroke-width: 2.5; rx: 10; ry: 10; }
+      .outer { fill: #f8fafc; stroke: #0f172a; stroke-width: 3; rx: 12; ry: 12; }
+      .divider { stroke: #0f172a; stroke-width: 2.5; }
+      .arrow { stroke: #2563eb; stroke-width: 4; fill: none; marker-end: url(#arrowhead); }
+      .down { stroke: #64748b; stroke-width: 3.5; fill: none; marker-end: url(#arrowheadGray); }
+    </style>
+
+    <marker id="arrowhead" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <polygon points="0 0, 12 6, 0 12" fill="#2563eb"></polygon>
+    </marker>
+
+    <marker id="arrowheadGray" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <polygon points="0 0, 12 6, 0 12" fill="#64748b"></polygon>
+    </marker>
+  </defs>
+
+  <!-- Outer frame -->
+  <rect x="30" y="30" width="1140" height="560" class="outer"></rect>
+  <line x1="30" y1="100" x2="1170" y2="100" class="divider"></line>
+
+  <!-- Title -->
+  <text x="600" y="73" text-anchor="middle" class="title">CAPITAL.PH ON STELLAR</text>
+
+  <!-- Section labels -->
+  <text x="170" y="160" text-anchor="middle" class="label">OFW (Abroad)</text>
+  <text x="600" y="160" text-anchor="middle" class="label">Stellar Network</text>
+  <text x="980" y="160" text-anchor="middle" class="label">Philippines</text>
+
+  <!-- Top row boxes -->
+  <rect x="85" y="205" width="170" height="90" class="box"></rect>
+  <text x="170" y="242" text-anchor="middle" class="text">Fiat Entry</text>
+  <text x="170" y="270" text-anchor="middle" class="text">(Anchor)</text>
+
+  <rect x="500" y="205" width="200" height="90" class="box"></rect>
+  <text x="600" y="242" text-anchor="middle" class="text">USDC</text>
+  <text x="600" y="270" text-anchor="middle" class="text">Settlement</text>
+
+  <rect x="900" y="205" width="180" height="90" class="box"></rect>
+  <text x="990" y="242" text-anchor="middle" class="text">EMI Partner</text>
+  <text x="990" y="270" text-anchor="middle" class="text">(Coins.ph)</text>
+
+  <!-- Horizontal arrows -->
+  <line x1="255" y1="250" x2="500" y2="250" class="arrow"></line>
+  <line x1="700" y1="250" x2="900" y2="250" class="arrow"></line>
+
+  <!-- Vertical arrows -->
+  <line x1="600" y1="295" x2="600" y2="345" class="down"></line>
+  <line x1="990" y1="295" x2="990" y2="345" class="down"></line>
+
+  <!-- Bottom row boxes -->
+  <rect x="430" y="360" width="340" height="170" class="box"></rect>
+  <text x="600" y="395" text-anchor="middle" class="text">Soroban Smart</text>
+  <text x="600" y="423" text-anchor="middle" class="text">Contract:</text>
+  <text x="600" y="455" text-anchor="middle" class="small">• Deposit</text>
+  <text x="600" y="482" text-anchor="middle" class="small">• Borrow</text>
+  <text x="600" y="509" text-anchor="middle" class="small">• Repay</text>
+  <text x="600" y="536" text-anchor="middle" class="small">• Liquidate</text>
+
+  <rect x="850" y="360" width="250" height="140" class="box"></rect>
+  <text x="975" y="395" text-anchor="middle" class="text">PHP Disbursement</text>
+  <text x="975" y="430" text-anchor="middle" class="small">• Wallet</text>
+  <text x="975" y="457" text-anchor="middle" class="small">• Bank Transfer</text>
+  <text x="975" y="484" text-anchor="middle" class="small">• Prepaid Card</text>
+</svg>

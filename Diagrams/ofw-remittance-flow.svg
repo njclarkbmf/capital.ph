@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500">
+  <defs>
+    <linearGradient id="stellar-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0D1F3C"/>
+      <stop offset="100%" style="stop-color:#1E3A5F"/>
+    </linearGradient>
+    <linearGradient id="header-gradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#10B981"/>
+      <stop offset="100%" style="stop-color:#059669"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="2" dy="2" stdDeviation="3" flood-opacity="0.15"/>
+    </filter>
+    <marker id="arrow-white" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="white"/>
+    </marker>
+    <marker id="arrow-green" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#10B981"/>
+    </marker>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="900" height="500" fill="#F8FAFC"/>
+  
+  <!-- Title -->
+  <rect x="0" y="0" width="900" height="50" fill="url(#header-gradient)"/>
+  <text x="450" y="32" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="white" text-anchor="middle">OFW Remittance Flow via Stellar</text>
+  
+  <!-- Source Country Section -->
+  <rect x="30" y="70" width="200" height="350" rx="10" fill="white" stroke="#E2E8F0" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="30" y="70" width="200" height="40" rx="10" fill="#3B82F6"/>
+  <text x="130" y="95" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="white" text-anchor="middle">SOURCE COUNTRY</text>
+  
+  <!-- OFW Icon -->
+  <circle cx="130" cy="155" r="35" fill="#DBEAFE" stroke="#3B82F6" stroke-width="2"/>
+  <text x="130" y="165" font-family="Arial, sans-serif" font-size="30" text-anchor="middle">👷</text>
+  <text x="130" y="205" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#1E293B" text-anchor="middle">OFW Worker</text>
+  <text x="130" y="220" font-family="Arial, sans-serif" font-size="9" fill="#64748B" text-anchor="middle">Earns USD/AED/SAR</text>
+  
+  <!-- Source Corridors -->
+  <rect x="50" y="240" width="160" height="25" rx="4" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1"/>
+  <text x="130" y="257" font-family="Arial, sans-serif" font-size="9" fill="#1E40AF" text-anchor="middle">🇺🇸 USA • 🇦🇪 UAE</text>
+  <rect x="50" y="270" width="160" height="25" rx="4" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1"/>
+  <text x="130" y="287" font-family="Arial, sans-serif" font-size="9" fill="#1E40AF" text-anchor="middle">🇸🇦 Saudi • 🇭🇰 Hong Kong</text>
+  
+  <!-- Fiat On-Ramp -->
+  <rect x="50" y="310" width="160" height="50" rx="6" fill="white" stroke="#3B82F6" stroke-width="2"/>
+  <text x="130" y="332" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#1E40AF" text-anchor="middle">Fiat On-Ramp</text>
+  <text x="130" y="350" font-family="Arial, sans-serif" font-size="8" fill="#64748B" text-anchor="middle">Bank → USDC via Anchor</text>
+  
+  <!-- Traditional path comparison -->
+  <rect x="50" y="375" width="160" height="35" rx="4" fill="#FEE2E2"/>
+  <text x="130" y="390" font-family="Arial, sans-serif" font-size="8" fill="#DC2626" text-anchor="middle">Traditional: 5-7 days</text>
+  <text x="130" y="403" font-family="Arial, sans-serif" font-size="8" fill="#DC2626" text-anchor="middle">Fees: 5-10%</text>
+  
+  <!-- Arrow to Stellar -->
+  <path d="M 235 250 L 280 250" stroke="#10B981" stroke-width="3" fill="none" marker-end="url(#arrow-green)"/>
+  <text x="257" y="240" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#10B981" text-anchor="middle">USDC</text>
+  
+  <!-- Stellar Network Section -->
+  <rect x="290" y="70" width="320" height="350" rx="10" fill="url(#stellar-bg)" filter="url(#shadow)"/>
+  <text x="450" y="100" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="white" text-anchor="middle">STELLAR NETWORK</text>
+  
+  <!-- Stellar Stats -->
+  <rect x="310" y="115" width="130" height="60" rx="6" fill="rgba(255,255,255,0.1)"/>
+  <text x="375" y="140" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="white" text-anchor="middle">3-5 sec</text>
+  <text x="375" y="160" font-family="Arial, sans-serif" font-size="10" fill="#94A3B8" text-anchor="middle">Settlement Time</text>
+  
+  <rect x="460" y="115" width="130" height="60" rx="6" fill="rgba(255,255,255,0.1)"/>
+  <text x="525" y="140" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="white" text-anchor="middle">~$0.00001</text>
+  <text x="525" y="160" font-family="Arial, sans-serif" font-size="10" fill="#94A3B8" text-anchor="middle">Transaction Fee</text>
+  
+  <!-- USDC Token -->
+  <circle cx="380" cy="230" r="30" fill="white"/>
+  <text x="380" y="225" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#2563EB" text-anchor="middle">USDC</text>
+  <text x="380" y="240" font-family="Arial, sans-serif" font-size="8" fill="#64748B" text-anchor="middle">Circle</text>
+  
+  <!-- SEP Standards -->
+  <rect x="430" y="200" width="160" height="70" rx="6" fill="rgba(255,255,255,0.95)"/>
+  <text x="510" y="220" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#1E293B" text-anchor="middle">SEP Standards</text>
+  <text x="510" y="238" font-family="Arial, sans-serif" font-size="9" fill="#64748B" text-anchor="middle">SEP-31: Cross-border</text>
+  <text x="510" y="253" font-family="Arial, sans-serif" font-size="9" fill="#64748B" text-anchor="middle">SEP-10: Authentication</text>
+  
+  <!-- Flow animation representation -->
+  <circle cx="340" cy="310" r="8" fill="#10B981"/>
+  <circle cx="380" cy="310" r="8" fill="#10B981" opacity="0.7"/>
+  <circle cx="420" cy="310" r="8" fill="#10B981" opacity="0.5"/>
+  <circle cx="460" cy="310" r="8" fill="#10B981" opacity="0.3"/>
+  <circle cx="500" cy="310" r="8" fill="#10B981" opacity="0.2"/>
+  <circle cx="540" cy="310" r="8" fill="#10B981" opacity="0.1"/>
+  
+  <!-- Anchor Network -->
+  <rect x="310" y="340" width="280" height="65" rx="6" fill="rgba(255,255,255,0.95)"/>
+  <text x="450" y="362" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#1E293B" text-anchor="middle">Stellar Anchor Network</text>
+  <text x="450" y="382" font-family="Arial, sans-serif" font-size="9" fill="#64748B" text-anchor="middle">Coins.ph acts as Philippine anchor</text>
+  <text x="450" y="397" font-family="Arial, sans-serif" font-size="9" fill="#64748B" text-anchor="middle">USDC ↔ PHP conversion at destination</text>
+  
+  <!-- Arrow to Philippines -->
+  <path d="M 615 250 L 660 250" stroke="#10B981" stroke-width="3" fill="none" marker-end="url(#arrow-green)"/>
+  <text x="637" y="240" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#10B981" text-anchor="middle">PHP</text>
+  
+  <!-- Philippines Section -->
+  <rect x="670" y="70" width="200" height="350" rx="10" fill="white" stroke="#E2E8F0" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="670" y="70" width="200" height="40" rx="10" fill="#EC4899"/>
+  <text x="770" y="95" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="white" text-anchor="middle">PHILIPPINES</text>
+  
+  <!-- Family Icon -->
+  <circle cx="770" cy="155" r="35" fill="#FCE7F3" stroke="#EC4899" stroke-width="2"/>
+  <text x="770" y="165" font-family="Arial, sans-serif" font-size="30" text-anchor="middle">👨‍👩‍👧</text>
+  <text x="770" y="205" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#1E293B" text-anchor="middle">Family/Recipient</text>
+  <text x="770" y="220" font-family="Arial, sans-serif" font-size="9" fill="#64748B" text-anchor="middle">Receives PHP instantly</text>
+  
+  <!-- EMI Partner -->
+  <rect x="690" y="240" width="160" height="50" rx="6" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+  <text x="770" y="262" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#92400E" text-anchor="middle">Coins.ph (EMI)</text>
+  <text x="770" y="278" font-family="Arial, sans-serif" font-size="8" fill="#92400E" text-anchor="middle">USDC → PHP Off-ramp</text>
+  
+  <!-- Disbursement Options -->
+  <text x="770" y="310" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#1E293B" text-anchor="middle">Disbursement Options:</text>
+  
+  <rect x="690" y="320" width="75" height="30" rx="4" fill="#DCFCE7" stroke="#10B981" stroke-width="1"/>
+  <text x="727" y="340" font-family="Arial, sans-serif" font-size="8" fill="#166534" text-anchor="middle">E-Wallet</text>
+  
+  <rect x="775" y="320" width="75" height="30" rx="4" fill="#DCFCE7" stroke="#10B981" stroke-width="1"/>
+  <text x="812" y="340" font-family="Arial, sans-serif" font-size="8" fill="#166534" text-anchor="middle">Bank</text>
+  
+  <rect x="690" y="355" width="75" height="30" rx="4" fill="#DCFCE7" stroke="#10B981" stroke-width="1"/>
+  <text x="727" y="375" font-family="Arial, sans-serif" font-size="8" fill="#166534" text-anchor="middle">Cash (OTC)</text>
+  
+  <rect x="775" y="355" width="75" height="30" rx="4" fill="#DCFCE7" stroke="#10B981" stroke-width="1"/>
+  <text x="812" y="375" font-family="Arial, sans-serif" font-size="8" fill="#166534" text-anchor="middle">Prepaid</text>
+  
+  <!-- Stellar comparison -->
+  <rect x="690" y="395" width="160" height="20" rx="4" fill="#DCFCE7"/>
+  <text x="770" y="409" font-family="Arial, sans-serif" font-size="8" fill="#166534" text-anchor="middle">Stellar: 3-5 sec • Fee: ~0%</text>
+  
+  <!-- Bottom Stats Bar -->
+  <rect x="0" y="435" width="900" height="65" fill="#1E293B"/>
+  
+  <rect x="50" y="450" width="160" height="40" rx="6" fill="#374151"/>
+  <text x="130" y="468" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="white" text-anchor="middle">$37B / year</text>
+  <text x="130" y="483" font-family="Arial, sans-serif" font-size="9" fill="#94A3B8" text-anchor="middle">PH Remittance Inflow</text>
+  
+  <rect x="230" y="450" width="160" height="40" rx="6" fill="#374151"/>
+  <text x="310" y="468" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="white" text-anchor="middle">10M+ OFWs</text>
+  <text x="310" y="483" font-family="Arial, sans-serif" font-size="9" fill="#94A3B8" text-anchor="middle">Overseas Workers</text>
+  
+  <rect x="410" y="450" width="160" height="40" rx="6" fill="#374151"/>
+  <text x="490" y="468" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="white" text-anchor="middle">3rd Largest</text>
+  <text x="490" y="483" font-family="Arial, sans-serif" font-size="9" fill="#94A3B8" text-anchor="middle">Remittance Market</text>
+  
+  <rect x="590" y="450" width="160" height="40" rx="6" fill="#10B981"/>
+  <text x="670" y="468" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="white" text-anchor="middle">99%+ Savings</text>
+  <text x="670" y="483" font-family="Arial, sans-serif" font-size="9" fill="#D1FAE5" text-anchor="middle">vs Traditional Fees</text>
+  
+  <rect x="770" y="450" width="100" height="40" rx="6" fill="#374151"/>
+  <text x="820" y="468" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="white" text-anchor="middle">22,000+</text>
+  <text x="820" y="483" font-family="Arial, sans-serif" font-size="9" fill="#94A3B8" text-anchor="middle">Cash-out Points</text>
+</svg>
